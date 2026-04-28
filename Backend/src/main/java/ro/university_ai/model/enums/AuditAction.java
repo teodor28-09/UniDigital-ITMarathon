@@ -1,0 +1,38 @@
+package ro.university_ai.model.enums;
+public enum AuditAction {
+    // Auth
+    USER_REGISTERED,
+    USER_LOGGED_IN,
+    USER_LOGGED_OUT,
+    PASSWORD_RESET_REQUESTED,
+    PASSWORD_RESET_COMPLETED,
+    // Admin - users
+    USER_CREATED,
+    USER_DEACTIVATED,
+    USER_REACTIVATED,
+    USER_ROLE_CHANGED,
+    // Admin - resources
+    RESOURCE_POOL_UPDATED,
+    COURSE_RESOURCES_ALLOCATED,
+    // Admin - activity types
+    ACTIVITY_TYPE_CREATED,
+    ACTIVITY_TYPE_UPDATED,
+    ACTIVITY_TYPE_DELETED,
+    // Admin - resource requests
+    RESOURCE_REQUEST_ADMIN_APPROVED,
+    RESOURCE_REQUEST_ADMIN_REJECTED,
+    // Professor - courses
+    COURSE_CREATED,
+    // Professor - materials
+    MATERIAL_UPLOADED,
+    MATERIAL_DELETED,
+    // Professor - resource requests
+    RESOURCE_REQUEST_APPROVED,
+    RESOURCE_REQUEST_REJECTED,
+    RESOURCE_REQUEST_FORWARDED_TO_ADMIN,
+    // Student
+    STUDENT_ENROLLED,
+    HOMEWORK_SUBMITTED,
+    TOKENS_CONSUMED,
+    RESOURCE_REQUEST_CREATED
+}

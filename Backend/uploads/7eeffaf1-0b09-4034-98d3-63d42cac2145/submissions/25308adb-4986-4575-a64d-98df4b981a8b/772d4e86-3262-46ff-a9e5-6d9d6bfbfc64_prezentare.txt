@@ -1,0 +1,108 @@
+Abordarea noastră:
+
+Problema
+- Mulți utilizatori folosesc o aplicație Web3 o singură dată și nu mai revin, pentru că experiența este dificilă și puțin atractivă.
+Pentru un utilizator nou, pașii necesari pentru a începe să folosească o aplicație Web3 sunt prea complicați.
+- Dificultatea de a aprecia numeric nivelul de informare al utilizatorilor într-un domeniu.
+- Găsirea voluntarilor dispuși să răspundă la quiz.
+
+Solutia
+Utilizatorul învață cum funcționează Web3 fără să fie nevoit să înțeleagă totul din start.
+Utilizatorul NU doar „joacă un joc”, ci interacționează cu blockchain-ul real.
+Prin învățare prin joc, utilizatorii înțeleg concepte Web3 fără teorie.
+Prin interacțiune reală, fiecare acțiune importantă este validată on-chain, nu simulată.
+
+Integrarea SUI
+Câștigurile sunt validate on-chain, iar recompensele sunt asociate direct cu wallet-ul utilizatorului, folosind tranzacții rapide și sigure pe Sui.
+
+Impact si viitor
+Proof of Click crește implicarea utilizatorilor prin învățare gamificată și are potențialul de a evolua într-o platformă Web3 completă, cu NFT-uri, sisteme de recompense și modele de monetizare.
+
+1. Problema
+Am observat că majoritatea utilizatorilor folosesc o aplicație Web3 o singură dată și nu mai revin.
+Procesul de onboarding este complex, iar platformele de învățare nu oferă interacțiuni reale on-chain.
+Scopul nostru este să facem Web3 mai simplu și mai atractiv încă de la prima interacțiune.
+
+Publicări și rapoarte care susțin această concluzie:
+1️⃣ PatentPC – Web3 User Retention Analysis
+
+Analizează date din mai multe dApp-uri
+
+Concluzie: retenția la 30 de zile este sub 10% pentru majoritatea aplicațiilor Web3
+
+📄 Publicație:
+
+Web3 User Stats: Wallet Connections, dApp Retention & Growth
+PatentPC, 2023
+
+
+Solutia
+Proof of Click rezolvă această problemă prin transformarea învățării Web3 într-o experiență de joc simplă și intuitivă.
+Utilizatorii interacționează direct cu blockchain-ul prin acțiuni reale, fără a fi nevoiți să înțeleagă toate detaliile tehnice de la început.
+Astfel, facem onboarding-ul mai ușor și experiența Web3 mai captivantă.
+
+Gamification crește implicarea utilizatorilor
+
+Experiențele gamificate pot crește engagement-ul cu ~40–60%
+
+Învățarea prin acțiune este mai eficientă decât conținutul pasiv
+
+Surse:
+
+TalentLMS – Gamification at Work Report
+
+Studii de gamification citate de Gartner & HBR
+
+Analize Web3 gamification (industry articles)
+
+Studiile arată că gamification poate crește implicarea utilizatorilor cu peste 40%.
+
+Web3 Gaming are adopție mare
+
+Jocurile blockchain atrag milioane de wallet-uri active zilnic
+
+
+
+Gaming-ul reprezintă o parte semnificativă din activitatea Web3
+
+Surse:
+
+DappRadar – State of Blockchain Gaming
+
+Raportări GameFi din 2023–2024
+
+„Jocurile blockchain atrag milioane de utilizatori activi, ceea ce arată că jocul este un format potrivit pentru Web3.”
+
+Integrare SUI
+Am ales Sui pentru că este un blockchain rapid și scalabil, potrivit pentru aplicații interactive și jocuri.
+În Proof of Click, folosim Sui pentru a valida câștigurile utilizatorilor prin tranzacții on-chain, asociate direct cu wallet-ul lor.
+Calculăm scorul local pentru o experiență fluidă, iar blockchain-ul este folosit doar acolo unde contează: pentru siguranță și corectitudine.
+
+de ce nu totul on-chain?
+
+Pentru a păstra experiența rapidă și accesibilă. Trimiterea fiecărui click on-chain ar fi lentă și costisitoare, așa că validăm doar rezultatul final.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
